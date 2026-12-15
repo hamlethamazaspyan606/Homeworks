@@ -1,0 +1,2 @@
+population,active,churned,expected_churn_next_12m,at_risk_threshold,at_risk_count,at_risk_expected_churn,risk_weighted_remaining_clv_amd,assumed_relative_save_rate,assumed_budget_share,proposed_annual_budget_amd,mean_start_clv_amd,mean_active_remaining_clv_amd,margin_amd,annual_discount,horizon_months
+1000,726,274,71.01492685900477,0.3,25,9.153198076732938,167775.96223178902,0.2,0.5,16777.5962231789,25356.546149108097,25711.797553024197,1300,0.1,24

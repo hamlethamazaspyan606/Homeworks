@@ -1,0 +1,91 @@
+{
+  "family": "Log-normal",
+  "predictor_columns": [
+    "Intercept",
+    "age_per_10",
+    "address_per_10",
+    "marital_Unmarried",
+    "voice_Yes",
+    "internet_Yes",
+    "custcat_E-service",
+    "custcat_Plus service",
+    "custcat_Total service"
+  ],
+  "parameters": {
+    "Intercept": 4.564603447173592,
+    "age_per_10": 0.3682615108739386,
+    "address_per_10": 0.42823866640839653,
+    "marital_Unmarried": -0.4473162490740121,
+    "voice_Yes": -0.46349830253432994,
+    "internet_Yes": -0.8405380804810031,
+    "custcat_E-service": 1.0258255315787055,
+    "custcat_Plus service": 0.8225057093173483,
+    "custcat_Total service": 1.0132629181407575,
+    "log_sigma": 0.28303167738553303
+  },
+  "numeric_centers": {
+    "age": 41.684,
+    "address": 11.551,
+    "income": 77.535
+  },
+  "numeric_scales": {
+    "age": 10,
+    "address": 10,
+    "income": 10
+  },
+  "categorical_levels": {
+    "region": [
+      "Zone 1",
+      "Zone 2",
+      "Zone 3"
+    ],
+    "marital": [
+      "Married",
+      "Unmarried"
+    ],
+    "ed": [
+      "College degree",
+      "Did not complete high school",
+      "High school degree",
+      "Post-undergraduate degree",
+      "Some college"
+    ],
+    "retire": [
+      "No",
+      "Yes"
+    ],
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "voice": [
+      "No",
+      "Yes"
+    ],
+    "internet": [
+      "No",
+      "Yes"
+    ],
+    "forward": [
+      "No",
+      "Yes"
+    ],
+    "custcat": [
+      "Basic service",
+      "E-service",
+      "Plus service",
+      "Total service"
+    ]
+  },
+  "reference_levels": {
+    "region": "Zone 1",
+    "marital": "Married",
+    "ed": "College degree",
+    "retire": "No",
+    "gender": "Female",
+    "voice": "No",
+    "internet": "No",
+    "forward": "No",
+    "custcat": "Basic service"
+  }
+}

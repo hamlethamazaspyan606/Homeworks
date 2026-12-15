@@ -1,0 +1,2 @@
+family,training_selected_holdout_c_index,AIC_full_refit,converged,features
+Log-normal,0.7298296166374342,2944.2006628141007,True,age; address; marital; voice; internet; custcat
